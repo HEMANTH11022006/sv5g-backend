@@ -1,0 +1,20 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "sv5g-salon-api",
+  "main": "src/index.js",
+  "compatibility_date": "2024-01-01",
+  "observability": {
+    "enabled": true
+  },
+  "vars": {
+    "TELEGRAM_BOT_TOKEN": "8857941813:AAFu-tD-nHxWMnC5sBF5oi70WX9i8M8nrQY",
+    "TELEGRAM_CHAT_ID": "5157852417"
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "sv5g-database",
+      "database_id": "782b9706-348c-42c8-b2a4-ba59cad41f36"
+    }
+  ]
+}
