@@ -1,6 +1,6 @@
 {
   "$schema": "node_modules/wrangler/config-schema.json",
-  "name": "sv5g-backend",
+  "name": "sv5g-salon-api",
   "main": "src/index.js",
   "compatibility_date": "2024-01-01",
   "observability": {
